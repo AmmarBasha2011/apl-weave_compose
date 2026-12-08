@@ -1,0 +1,20 @@
+{
+  "name": "weave_compose",
+  "package": "weave-compose",
+  "version": "1.0.0",
+  "title": "مكتبة weave_compose للغة APL",
+  "description": "مكتبة weave للغة APL. كلمات عربية للغة APL تلف حزمة weave.",
+  "entry": "weave_compose_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "weave-compose"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "weave_compose"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-weave_compose"
+}
